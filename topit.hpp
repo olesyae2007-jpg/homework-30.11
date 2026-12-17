@@ -20,7 +20,6 @@ namespace topit {
     virtual ~IDraw() = default;
   };
 
-  // Интерфейс внешнего вида фигур
   struct IVisual {
     virtual char glyph() const = 0;
     virtual const char* color() const = 0;
